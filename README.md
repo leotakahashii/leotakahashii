@@ -36,14 +36,8 @@ Dashboard de clima consumindo a API do OpenWeather.
 
 ## Estatísticas
 
-## Estatísticas
-
 <div align="center">
   <img src="./profile-3d-contrib/profile-green.svg" width="600" alt="Contribuições em 3D" />
-</div>
-
-![Contribuições em 3D](./profile-3d-contrib/profile-green.svg)
-
 </div>
 
 ## Contato
