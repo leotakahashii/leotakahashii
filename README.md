@@ -20,19 +20,16 @@ Meu maior foco é o back-end com Java e Spring Boot, e uso Node.js e React quand
 
 </div>
 
-## 🚀 Projetos em destaque
+## 🚀 O que estou construindo
 
-**movement-academy-api**
-API em Spring Boot para gestão de academia.
+Projetos práticos para consolidar o que aprendo, com foco em back-end Java.
 
-**eclipse-hotel-api**
-API para gestão de hotel.
-
-**Sistema de Folha de Pagamento**
-Sistema em Java com herança e polimorfismo, cobrindo funcionários padrão, comissionados e de produção.
-
-**Leo's Sky**
-Dashboard de clima consumindo a API do OpenWeather.
+| Projeto | O que faz | Tecnologias |
+|---:|:---|:---|
+| 🏋️ **[movement-academy-api](https://github.com/leotakahashii/movement-academy-api)** | API de gestão de academia com planos, alunos e matrículas. Em desenvolvimento. | Java 21 · Spring Boot · PostgreSQL |
+| 🏨 **[eclipse-hotel-api](https://github.com/leotakahashii/eclipse-hotel-api)** | API de gestão de hotel. | Java · Spring Boot |
+| 💼 **Sistema de Folha de Pagamento** | Cálculo de folha para funcionários padrão, comissionados e de produção, usando herança e polimorfismo. | Java |
+| 🌤️ **Leo's Sky** | Dashboard de clima que consome a API do OpenWeather. | JavaScript · REST API |
 
 ## 📊 Estatísticas
 
@@ -42,4 +39,9 @@ Dashboard de clima consumindo a API do OpenWeather.
 
 ## 📫 Contato
 
-[LinkedIn](https://linkedin.com/in/leonardotakahashii)
+<a href="https://linkedin.com/in/leonardotakahashii" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+</a>
+<a href="mailto:leonardotakahashii@yahoo.com">
+  <img src="https://skillicons.dev/icons?i=gmail" alt="E-mail" />
+</a>
