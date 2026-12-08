@@ -39,5 +39,5 @@ Projetos práticos para consolidar o que aprendo, com foco em back-end Java.
 
 ## 📫 Contato
 
-[LinkedIn](https://linkedin.com/in/leonardotakahashii) | [ Instagram @leotakahashii](https://www.instagram.com/leotakahashii/) | [E-mail de contato](mailto:leonardotakahashii@yahoo.com)
+[LinkedIn](https://linkedin.com/in/leonardotakahashii) | [@leotakahashii](https://www.instagram.com/leotakahashii/) | [leonardotakahashii@yahoo.com](mailto:leonardotakahashii@yahoo.com)
 
