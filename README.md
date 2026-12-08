@@ -2,13 +2,13 @@
 
 Desenvolvedor Full Stack com foco em back-end Java | Rio de Janeiro, Brasil
 
-## Sobre mim
+## 👋 Sobre mim
 
 Venho da gastronomia, onde trabalhei como padeiro e auxiliar de cozinha, e hoje estou migrando para a tecnologia. Estudo Ciência da Computação no IBMR e complemento a faculdade com estudos por conta própria, sempre construindo projetos práticos para fixar o que aprendo.
 
 Meu maior foco é o back-end com Java e Spring Boot, e uso Node.js e React quando preciso trabalhar com Full Stack. Também tenho experiência prática com suporte técnico, pela empresa de manutenção de computadores da minha família. Estou em busca da minha primeira oportunidade de estágio na área.
 
-## Tecnologias
+## 🛠️ Tecnologias
 
 <div align="center">
 
@@ -20,7 +20,7 @@ Meu maior foco é o back-end com Java e Spring Boot, e uso Node.js e React quand
 
 </div>
 
-## Projetos em destaque
+## 🚀 Projetos em destaque
 
 **movement-academy-api**
 API em Spring Boot para gestão de academia.
@@ -34,12 +34,12 @@ Sistema em Java com herança e polimorfismo, cobrindo funcionários padrão, com
 **Leo's Sky**
 Dashboard de clima consumindo a API do OpenWeather.
 
-## Estatísticas
+## 📊 Estatísticas
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-green.svg" width="600" alt="Contribuições em 3D" />
 </div>
 
-## Contato
+## 📫 Contato
 
 [LinkedIn](https://linkedin.com/in/leonardotakahashii)
